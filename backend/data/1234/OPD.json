@@ -1,0 +1,20 @@
+{
+    "CHTNO": "88001555",
+    "NAME": "王小美",
+    "caseno": "1001",
+    "SCHDATE": "2024-06-15T00:00:00",
+    "EXEDEPT": "N/A",
+    "EXEDR": "N/A",
+    "Subjective": "",
+    "Objective": "",
+    "Assessment": [],
+    "AGE": 32,
+    "GENDER": "女",
+    "HEIGHT": 162.0,
+    "WEIGHT": 54.0,
+    "PULSE": 78,
+    "BP": "110/70",
+    "ALLERGY": "Aspirin",
+    "IDENTITY": "一般",
+    "NOTE": "IVF-ET病人"
+}

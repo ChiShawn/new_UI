@@ -1,0 +1,88 @@
+{
+  "CHTNO": "88001555",
+  "NAME": "測試用",
+  "caseno": "",
+  "SCHDATE": "2024/06/15",
+  "EXEDEPT": "",
+  "EXEDR": "",
+  "Subjective": "prolonged MC period for a long time\nmyoma and adenomyosis were told and sono\nObs/Gyn history\n1.GP1 , sex (+), SD\n2.LMP:5-3\n3.MC: irregular (D/I:)\n\n\n\n\n\n   Dysmenorrhea (+); menorrhagia (++)\n\n\n\n\n\n4.Pap smear (+)",
+  "Objective": "sono: adenomyosis 6.3 cm, 5 myomas about 2.5--1 cm, (SUBMOCOSAL MYOMA 2.5 CM), RT adnexal cyst 2 cm\nX-ray: 胸部X光正常\nBlood Test: Hb 12.5, WBC 7.2\n年齡: 32 歲\n性別: 女\n身高: 162 Cm\n體重: 54 Kg\nBMI: 20.6\n脈搏: 78 下/分\n血壓: 110/70 mmHg\n過敏藥物: Aspirin\n身份: 一般\n備註: IVF-ET病人",
+  "Assessment": [],
+  "ObjectiveDetails": [
+    {
+      "key": "超音波 (Sono)",
+      "value": "adenomyosis 6.3 cm, 5 myomas about 2.5--1 cm, (SUBMOCOSAL MYOMA 2.5 CM), RT adnexal cyst 2 cm",
+      "original_line": "sono: adenomyosis 6.3 cm, 5 myomas about 2.5--1 cm, (SUBMOCOSAL MYOMA 2.5 CM), RT adnexal cyst 2 cm"
+    },
+    {
+      "key": "X光 (X-ray)",
+      "value": "胸部X光正常",
+      "original_line": "X-ray: 胸部X光正常"
+    },
+    {
+      "key": "抽血 (Blood Test)",
+      "value": "Hb 12.5, WBC 7.2",
+      "original_line": "Blood Test: Hb 12.5, WBC 7.2"
+    },
+    {
+      "key": "一般描述",
+      "value": "年齡: 32 歲",
+      "original_line": "年齡: 32 歲"
+    },
+    {
+      "key": "一般描述",
+      "value": "性別: 女",
+      "original_line": "性別: 女"
+    },
+    {
+      "key": "一般描述",
+      "value": "身高: 162 Cm",
+      "original_line": "身高: 162 Cm"
+    },
+    {
+      "key": "一般描述",
+      "value": "體重: 54 Kg",
+      "original_line": "體重: 54 Kg"
+    },
+    {
+      "key": "一般描述",
+      "value": "BMI: 20.6",
+      "original_line": "BMI: 20.6"
+    },
+    {
+      "key": "一般描述",
+      "value": "脈搏: 78 下/分",
+      "original_line": "脈搏: 78 下/分"
+    },
+    {
+      "key": "一般描述",
+      "value": "血壓: 110/70 mmHg",
+      "original_line": "血壓: 110/70 mmHg"
+    },
+    {
+      "key": "一般描述",
+      "value": "過敏藥物: Aspirin",
+      "original_line": "過敏藥物: Aspirin"
+    },
+    {
+      "key": "一般描述",
+      "value": "身份: 一般",
+      "original_line": "身份: 一般"
+    },
+    {
+      "key": "一般描述",
+      "value": "備註: IVF-ET病人",
+      "original_line": "備註: IVF-ET病人"
+    }
+  ],
+  "AGE": null,
+  "GENDER": null,
+  "HEIGHT": null,
+  "WEIGHT": null,
+  "BMI": null,
+  "PULSE": null,
+  "BP": null,
+  "ALLERGY": null,
+  "IDENTITY": null,
+  "NOTE": null
+}
